@@ -1,11 +1,306 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
     <meta charset="UTF-8">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>sample page</title>
+
+    <title>BITE-RUSH</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="./assets/icon.png">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Login Popup -->
+
+<div class="login-modal" id="loginModal">
+
+    <div class="login-box">
+
+        <button class="close-btn" id="closeLogin">
+            ×
+        </button>
+
+        <h2>Welcome to BITE-RUSH</h2>
+
+        <p>Login to continue ordering food</p>
+
+        <input
+            type="email"
+            id="email"
+            placeholder="Enter your email"
+        >
+
+        <input
+            type="password"
+            id="password"
+            placeholder="Enter your password"
+        >
+
+        <button class="login-submit" id="loginSubmit">
+            Login
+        </button>
+
+        <p id="loginMessage"></p>
+
+    </div>
+
+</div>
+
 </head>
+
+
 <body>
-    
+
+    <div class="main-container">
+
+
+        <!-- ================= HEADER ================= -->
+
+        <header class="header">
+
+            <!-- Logo -->
+
+            <div class="logo">
+
+                <img 
+                    src="./assets/icon.png" 
+                    alt="Bite-Rush Logo"
+                >
+
+                <h1>BITE-RUSH</h1>
+
+            </div>
+
+
+            <!-- Search -->
+
+            <div class="search-box">
+
+                <input 
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search products..."
+                >
+
+                <button id="searchBtn">
+                    🔍
+                </button>
+
+            </div>
+
+
+            <!-- Header Options -->
+
+            <div class="header-options">
+
+               <button class="login-btn" id="loginBtn">
+                LogIn
+               </button>
+
+                <button class="cart-btn">
+                    🛒 Cart
+                    <span id="cartCount">0</span>
+                </button>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- ================= CATEGORIES ================= -->
+
+        <nav class="categories">
+
+    <button onclick="filterProducts('all')">
+        All
+    </button>
+
+    <button onclick="filterProducts('beauty')">
+        Beauty
+    </button>
+
+    <button onclick="filterProducts('groceries')">
+        Groceries
+    </button>
+
+    <button onclick="filterProducts('furniture')">
+        Furniture
+    </button>
+
+    <button onclick="filterProducts('fragrances')">
+        Fragrances
+    </button>
+
+</nav>
+
+
+
+        <!-- ================= HERO ================= -->
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <h2>
+                    Delicious Food & Grocery!!
+                    <br>
+                    Delivered Fast
+                </h2>
+
+                <p>
+                    Discover amazing products
+                    and order them easily.
+                </p>
+
+                <button class="hero-btn">
+                    Order Now
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= SEARCH RESULT ================= -->
+
+        <section class="search-result-section">
+
+            <div class="section-heading">
+
+                <h2>
+                    Search Result
+                </h2>
+
+            </div>
+
+
+            <div 
+                class="search-result"
+                id="searchResult"
+            >
+
+                <!-- Searched product will appear here -->
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= ALL PRODUCTS ================= -->
+
+        <section class="products-section">
+
+            <div class="section-heading">
+
+                <h2>
+                    All Products
+                </h2>
+
+                <button class="view-all">
+                    View All →
+                </button>
+
+            </div>
+
+
+            <div 
+                class="product-container"
+                id="productContainer"
+            >
+
+                <!-- Products will come from DummyJSON -->
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= FOOTER ================= -->
+
+        <footer class="footer">
+
+            <div class="footer-content">
+
+                <div>
+
+                    <h3>BITE-RUSH</h3>
+
+                    <p>
+                        Delicious products,
+                        delivered fast.
+                    </p>
+
+                </div>
+
+
+                <div>
+
+                    <h3>Quick Links</h3>
+
+                    <p>Home</p>
+
+                    <p>Products</p>
+
+                    <p>About</p>
+
+                </div>
+
+
+                <div>
+
+                    <h3>Contact</h3>
+
+                    <p>📞 +91 98765 43210</p>
+
+                    <p>✉️ support@biterush.com</p>
+
+                </div>
+
+            </div>
+
+
+            <div class="copyright">
+
+                <p>
+                    © 2026 BITE-RUSH | All Rights Reserved
+                </p>
+
+            </div>
+
+        </footer>
+
+
+    </div>
+    <!-- Cart Popup -->
+
+<div class="cart-popup" id="cartPopup">
+
+    <span class="cart-icon">🛒</span>
+
+    <div>
+        <strong>Added to Cart!</strong>
+        <p>Product added successfully.</p>
+    </div>
+
+</div>
+
+
+    <!-- JavaScript -->
+
+    <script src="APP.JS"></script>
+
 </body>
+
 </html>
